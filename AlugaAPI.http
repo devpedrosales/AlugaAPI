@@ -1,0 +1,6 @@
+@AlugaAPI_HostAddress = http://localhost:5110
+
+GET {{AlugaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
